@@ -1,0 +1,6 @@
+fastapi
+jinja2
+uvicorn
+pymysql
+python-multipart
+sqlalchemy
